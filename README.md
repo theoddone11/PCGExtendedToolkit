@@ -1,3 +1,8 @@
+This is only here for convenience until I double check i have the git submodule properly setup.
+
+
+___________________________________
+
 ![UE 5.6](https://img.shields.io/badge/UE-5.6-darkgreen) ![5.5](https://img.shields.io/badge/5.5-darkgreen) ![5.4](https://img.shields.io/badge/5.4-darkgreen) ![5.3](https://img.shields.io/badge/5.3-darkgreen) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Nebukam/PCGExtendedToolkit)
 # PCG Extended Toolkit 
 
